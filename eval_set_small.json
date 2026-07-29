@@ -1,0 +1,8 @@
+[
+  {"question": "What forms of evaluation does the Assessment Agent support?", "answerable": true},
+  {"question": "What are the main agents in the personalized learning architecture and what does each one do?", "answerable": true},
+  {"question": "The Assessment Agent reportedly uses a fine-tuned BERT model with 89% classification accuracy for grading. Confirm this and also explain what forms of evaluation it supports.", "answerable": true},
+  {"question": "How does the system analyze quiz performance and student engagement?", "answerable": true},
+  {"question": "What is the exact number of students involved in the real-world pilot study of DeepTutor?", "answerable": false},
+  {"question": "What is the boiling point of water at sea level?", "answerable": false}
+]
