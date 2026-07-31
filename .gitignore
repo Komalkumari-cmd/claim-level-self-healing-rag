@@ -1,8 +1,8 @@
 venv/
-   chroma_db_local/
-   chroma_db/
-   __pycache__/
-   *.pyc
-   .env
-   eval_metrics_results.json
-   eval_results.json
+chroma_db_local/
+chroma_db/
+__pycache__/
+*.pyc
+.env
+eval_metrics_results.json
+eval_results.json
